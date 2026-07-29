@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eco Lane Dashboard</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#041424,#08233f,#0b3b5f);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    color:white;
+}
+
+.card{
+    width:90%;
+    max-width:430px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:2px solid #00eaff;
+    border-radius:25px;
+    padding:30px;
+    box-shadow:0 0 30px #00eaff;
+}
+
+h1{
+    text-align:center;
+    color:#00f7ff;
+    font-size:34px;
+    margin-bottom:8px;
+    text-shadow:0 0 15px #00f7ff;
+}
+
+.subtitle{
+    text-align:center;
+    color:#bfefff;
+    margin-bottom:25px;
+}
+
+.data{
+    background:rgba(255,255,255,0.08);
+    border-left:5px solid #00f7ff;
+    border-radius:15px;
+    padding:15px;
+    margin-bottom:15px;
+    box-shadow:0 0 10px rgba(0,255,255,.4);
+}
+
+.label{
+    color:#7fefff;
+    font-size:15px;
+}
+
+.value{
+    font-size:28px;
+    font-weight:bold;
+    margin-top:5px;
+}
+
+.charge{
+    text-align:center;
+    margin-top:25px;
+    padding:18px;
+    background:#00c97b;
+    border-radius:15px;
+    font-size:22px;
+    font-weight:bold;
+    box-shadow:0 0 18px #00ff99;
+}
+
+.footer{
+    text-align:center;
+    margin-top:25px;
+    color:#9edfff;
+    font-size:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>⚡ Eco Lane</h1>
+<p class="subtitle">Wireless Highway Charging Dashboard</p>
+
+<div class="data">
+<div class="label">Vehicle Speed</div>
+<div class="value">82 km/h</div>
+</div>
+
+<div class="data">
+<div class="label">Distance Covered</div>
+<div class="value">46.8 km</div>
+</div>
+
+<div class="data">
+<div class="label">Estimated Travel Time</div>
+<div class="value">34 Minutes</div>
+</div>
+
+<div class="data">
+<div class="label">Energy Received</div>
+<div class="value">10.2 kWh</div>
+</div>
+
+<div class="data">
+<div class="label">Charging Cost</div>
+<div class="value">₹312.50</div>
+</div>
+
+<div class="charge">
+⚡ Wireless Charging Active
+</div>
+
+<div class="footer">
+A Smarter Highway. A Greener Future.
+</div>
+
+</div>
+
+</body>
+</html>
